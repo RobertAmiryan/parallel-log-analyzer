@@ -39,6 +39,7 @@ benchmarks/results/
 
 # Logs
 *.log
+logs.txt
 
 # IDE
 .vscode/
